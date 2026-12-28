@@ -239,6 +239,92 @@
   .ns-card .ns-name { font-size: 12.5px; font-weight: 700; }
   .ns-card .ns-sub { font-size: 10.5px; opacity: 0.78; margin-top: 2px; }
 
+
+  .global-search-wrap {
+    flex: 1; min-width: 260px; max-width: 440px; position: relative;
+  }
+  .global-search-input {
+    width: 100%; padding: 9px 14px 9px 36px; border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.35); background: rgba(255,255,255,0.16);
+    color: #fff; font-size: 12.5px; outline: none; backdrop-filter: blur(8px);
+    transition: all 0.16s;
+  }
+  .global-search-input::placeholder { color: rgba(255,255,255,0.78); }
+  .global-search-input:focus { background: rgba(255,255,255,0.26); border-color: #a7f3d0; box-shadow: 0 0 0 3px rgba(167,243,208,0.22); }
+  .global-search-icon { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); font-size: 13px; opacity: 0.9; pointer-events: none; }
+  .gs-dropdown {
+    position: absolute; top: calc(100% + 6px); left: 0; right: 0;
+    background: #fff; color: var(--text); border-radius: 14px;
+    box-shadow: 0 18px 40px rgba(15,23,42,0.28); border: 1px solid #cbd5e1;
+    max-height: 380px; overflow-y: auto; z-index: 999; display: none; padding: 6px;
+  }
+  .gs-item {
+    padding: 8px 12px; border-radius: 9px; cursor: pointer; font-size: 12px;
+    display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    border-bottom: 1px solid #f1f5f9;
+  }
+  .gs-item:last-child { border-bottom: none; }
+  .gs-item:hover { background: #eff6ff; }
+  .gs-item strong { color: #1e3a8a; }
+
+
+  /* Unique Visual Allotment Hub */
+  .allot-hub {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 48%, #0f766e 100%);
+    border-radius: 20px; padding: 20px 22px; margin-bottom: 20px; color: #fff;
+    box-shadow: 0 14px 34px rgba(15, 23, 42, 0.22);
+    border: 1px solid rgba(255,255,255,0.12);
+  }
+  .allot-hub-head {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+    margin-bottom: 16px; border-bottom: 1px solid rgba(255,255,255,0.16); padding-bottom: 12px;
+  }
+  .allot-hub-head h2 { font-size: 16px; font-weight: 800; display: flex; align-items: center; gap: 8px; }
+  .allot-shift-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+  .allot-pill {
+    padding: 5px 13px; border-radius: 99px; font-size: 11.5px; font-weight: 700;
+    cursor: pointer; border: 1px solid rgba(255,255,255,0.28); background: rgba(255,255,255,0.1);
+    color: #fff; transition: all 0.16s;
+  }
+  .allot-pill:hover { background: rgba(255,255,255,0.22); }
+  .allot-pill.active { background: #34d399; color: #064e3b; border-color: #34d399; }
+
+  .allot-summary-row {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 16px;
+  }
+  .allot-sum-card {
+    background: rgba(255,255,255,0.1); backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.18); border-radius: 14px; padding: 12px 15px;
+  }
+  .allot-sum-card .lbl { font-size: 10.5px; font-weight: 700; text-transform: uppercase; opacity: 0.82; letter-spacing: 0.5px; }
+  .allot-sum-card .val { font-size: 26px; font-weight: 800; line-height: 1.2; margin: 2px 0; }
+  .allot-sum-card .sub { font-size: 10.5px; color: #a7f3d0; font-weight: 600; }
+
+  .allot-cat-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); gap: 11px;
+  }
+  .allot-cat-card {
+    background: rgba(255,255,255,0.97); color: #0f172a; border-radius: 14px;
+    padding: 12px 14px; box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: transform 0.16s, box-shadow 0.16s;
+  }
+  .allot-cat-card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,0.18); }
+  .allot-cat-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+  .allot-cat-name { font-size: 12px; font-weight: 700; color: #1e293b; }
+  .allot-cat-total { font-size: 20px; font-weight: 800; color: #1e3a8a; }
+  .allot-bar {
+    height: 8px; border-radius: 99px; background: #e2e8f0; overflow: hidden;
+    display: flex; margin: 6px 0 8px;
+  }
+  .ab-a { background: linear-gradient(90deg, #2563eb, #3b82f6); height: 100%; }
+  .ab-b { background: linear-gradient(90deg, #0d9488, #14b8a6); height: 100%; }
+  .ab-c { background: linear-gradient(90deg, #d97706, #f59e0b); height: 100%; }
+  .allot-mini-chips { display: flex; flex-wrap: wrap; gap: 4px; font-size: 10px; font-weight: 700; }
+  .amc { padding: 1px 6px; border-radius: 6px; }
+  .amc-a { background: #eff6ff; color: #1d4ed8; }
+  .amc-b { background: #f0fdfa; color: #0f766e; }
+  .amc-c { background: #fffbeb; color: #b45309; }
+
   @media print { .hero-actions, .tabs-wrap, .toolbar, .sub-tabs, .area-selector-bar, .footer { display: none !important; } .hero { position: static; } }
 </style>
 </head>
@@ -253,6 +339,11 @@
         <h1>ADMIN WARD MASTER <span class="live-pill"><span class="pulse"></span>18 SHEETS • D-WARD</span></h1>
         <p>Step-by-Step Hierarchy • Area-Wise Explorer • Nagar Sevak (Corporator) • Fleet, GVP &amp; Manpower</p>
       </div>
+    </div>
+    <div class="global-search-wrap">
+      <span class="global-search-icon">🔍</span>
+      <input type="text" id="globalSearchInput" class="global-search-input" placeholder="Search area, vehicle, supervisor, corporator, GVP..." oninput="runGlobalSearch()" onfocus="runGlobalSearch()">
+      <div id="gsDropdown" class="gs-dropdown"></div>
     </div>
     <div class="hero-actions">
       <button class="btn btn-wa" onclick="copyWhatsApp()">💬 WhatsApp Report</button>
@@ -363,6 +454,7 @@ function renderDashboard() {
   ];
 
   document.getElementById('sec-dashboard').innerHTML = `
+    <div id="allotHubContainer"></div>
     <div class="kpi-grid">
       ${kpis.map(k => `
         <div class="kpi-card" style="--bar:${k.bar}" onclick="switchTab('${k.go}')">
@@ -404,6 +496,7 @@ function renderDashboard() {
     </div>
   `;
 
+  renderAllotHub();
   if (typeof Chart !== 'undefined') {
     Object.values(charts).forEach(c => c.destroy());
     charts.hh = new Chart(document.getElementById('hhChart'), {
@@ -879,6 +972,168 @@ function renderSupervisor() {
         ${subTabs.map(t=>`<button class="sub-tab ${t.id===supSubTab?'active':''}" onclick="supSubTab='${t.id}';renderSupervisor();">${t.label}</button>`).join('')}
       </div>
       ${bodyHtml}
+    </div>
+  `;
+}
+
+
+function runGlobalSearch() {
+  const inp = document.getElementById('globalSearchInput');
+  const box = document.getElementById('gsDropdown');
+  const q = (inp.value || '').trim().toLowerCase();
+  if (!q) { box.style.display = 'none'; return; }
+
+  const results = [];
+  // Areas
+  DB.areas.forEach((a, idx) => {
+    if (a.name.toLowerCase().includes(q) || String(a.eward).includes(q) || (a.corporator||'').toLowerCase().includes(q)) {
+      results.push({ type: 'Area', label: `${a.name} (EW ${a.eward} • Unit ${a.unit})`, action: `selectedAreaIdx=${idx};areaSubTab='hh';switchTab('area');closeGS();` });
+    }
+  });
+  // Supervisors
+  if (typeof SUP_LIST !== 'undefined') {
+    SUP_LIST.forEach(s => {
+      if (s.name.toLowerCase().includes(q) || s.role.toLowerCase().includes(q) || (s.mob||'').includes(q)) {
+        results.push({ type: 'Supervisor', label: `${s.name} — ${s.role}`, action: `selectedSupId='${s.id}';supSubTab='pc';switchTab('supervisor');closeGS();` });
+      }
+    });
+  }
+  // Corporators
+  if (typeof getUniqueCorporators === 'function') {
+    getUniqueCorporators().forEach(c => {
+      if (c.name.toLowerCase().includes(q)) {
+        results.push({ type: 'Nagar Sevak', label: `${c.name} (EW ${[...c.ewards].join(', ')})`, action: `selectedNS='${c.name.replace(/'/g,"\\'")}';nsSubTab='hh';switchTab('nagarsevak');closeGS();` });
+      }
+    });
+  }
+  // GVP Points
+  DB.gvp.forEach(g => {
+    if ((g.location||'').toLowerCase().includes(q) || (g.a_veh||'').toLowerCase().includes(q) || (g.b_veh||'').toLowerCase().includes(q)) {
+      results.push({ type: 'GVP', label: `${g.location} (${g.a_veh})`, action: `switchTab('gvp');document.getElementById('searchInput').value='${q}';renderDataTable();closeGS();` });
+    }
+  });
+  // PC Tipper vehicles / roads
+  DB.pc_tipper.forEach(p => {
+    if ((p.vehicle||'').toLowerCase().includes(q) || (p.road_name||'').toLowerCase().includes(q)) {
+      results.push({ type: 'PC Tipper', label: `${p.vehicle} — ${p.road_name} (${p.trip})`, action: `switchTab('pc_tipper');document.getElementById('searchInput').value='${q}';renderDataTable();closeGS();` });
+    }
+  });
+  // Hotels
+  DB.hotels.forEach(h => {
+    if ((h.name||'').toLowerCase().includes(q) || (h.street||'').toLowerCase().includes(q)) {
+      results.push({ type: 'Hotel', label: `${h.name} (${h.street})`, action: `switchTab('hotels');document.getElementById('searchInput').value='${q}';renderDataTable();closeGS();` });
+    }
+  });
+  // Kasara Staff
+  DB.kasara.forEach(k => {
+    if ((k.name||'').toLowerCase().includes(q) || String(k.empid).includes(q)) {
+      results.push({ type: 'Staff', label: `${k.name} (ID: ${k.empid})`, action: `switchTab('kasara');document.getElementById('searchInput').value='${q}';renderDataTable();closeGS();` });
+    }
+  });
+
+  const top = results.slice(0, 14);
+  if (!top.length) {
+    box.innerHTML = `<div class="gs-item" style="color:var(--muted);">No matching records found for "${q}"</div>`;
+  } else {
+    box.innerHTML = top.map(r => `<div class="gs-item" onclick="${r.action}"><span><strong>${r.label}</strong></span><span class="pill pill-blue">${r.type}</span></div>`).join('');
+  }
+  box.style.display = 'block';
+}
+function closeGS() { document.getElementById('gsDropdown').style.display = 'none'; }
+document.addEventListener('click', e => {
+  if (!e.target.closest('.global-search-wrap')) closeGS();
+});
+
+
+let allotShiftFilter = 'ALL';
+const ALLOT_ICONS = {
+  'PCT Driver': '🚛', 'PCT Helper': '👷', 'BOV': '🛺', 'CSS Helper': '🏘️',
+  'CHL Driver': '🏗️', 'CHL Helper': '🛠️', 'LRC Driver': '🚚', 'LRC Helper': '🧰',
+  'Mini Tipper Driver': '🚐', 'Mini Tipper Helper': '👷', 'Manual Sweeper': '🧹'
+};
+
+function renderAllotHub() {
+  const el = document.getElementById('allotHubContainer');
+  if (!el) return;
+  const cats = [...new Set(DB.allotment.map(x => x.category))];
+  let sumA = 0, sumB = 0, sumC = 0;
+  const items = cats.map(c => {
+    const a = parseInt((DB.allotment.find(x => x.category===c && x.shift==='Shift A')||{}).allotted || 0);
+    const b = parseInt((DB.allotment.find(x => x.category===c && x.shift==='Shift B')||{}).allotted || 0);
+    const cs = parseInt((DB.allotment.find(x => x.category===c && x.shift==='Shift C')||{}).allotted || 0);
+    sumA += a; sumB += b; sumC += cs;
+    return { cat: c, a, b, c: cs, total: a + b + cs, icon: ALLOT_ICONS[c] || '📌' };
+  });
+  const grand = sumA + sumB + sumC;
+
+  const shownItems = items.map(it => {
+    let focus = it.total;
+    if (allotShiftFilter === 'A') focus = it.a;
+    else if (allotShiftFilter === 'B') focus = it.b;
+    else if (allotShiftFilter === 'C') focus = it.c;
+    return { ...it, focus };
+  }).filter(it => allotShiftFilter === 'ALL' ? it.total > 0 : it.focus > 0);
+
+  el.innerHTML = `
+    <div class="allot-hub">
+      <div class="allot-hub-head">
+        <h2>⚡ Live Shift-Wise Allotment Hub <span class="live-pill"><span class="pulse"></span>WARD D • ALL SHIFTS</span></h2>
+        <div class="allot-shift-pills">
+          <button class="allot-pill ${allotShiftFilter==='ALL'?'active':''}" onclick="allotShiftFilter='ALL';renderAllotHub();">All (${grand})</button>
+          <button class="allot-pill ${allotShiftFilter==='A'?'active':''}" onclick="allotShiftFilter='A';renderAllotHub();">🌅 Shift A (${sumA})</button>
+          <button class="allot-pill ${allotShiftFilter==='B'?'active':''}" onclick="allotShiftFilter='B';renderAllotHub();">🌇 Shift B (${sumB})</button>
+          <button class="allot-pill ${allotShiftFilter==='C'?'active':''}" onclick="allotShiftFilter='C';renderAllotHub();">🌙 Shift C (${sumC})</button>
+        </div>
+      </div>
+
+      <div class="allot-summary-row">
+        <div class="allot-sum-card">
+          <div class="lbl">Grand Total Allotted</div>
+          <div class="val">${grand}</div>
+          <div class="sub">100% Active Ward D Allocation</div>
+        </div>
+        <div class="allot-sum-card">
+          <div class="lbl">🌅 Shift A (Morning)</div>
+          <div class="val">${sumA}</div>
+          <div class="sub">${Math.round((sumA/grand)*100)}% of total strength</div>
+        </div>
+        <div class="allot-sum-card">
+          <div class="lbl">🌇 Shift B (Afternoon)</div>
+          <div class="val">${sumB}</div>
+          <div class="sub">${Math.round((sumB/grand)*100)}% of total strength</div>
+        </div>
+        <div class="allot-sum-card">
+          <div class="lbl">🌙 Shift C (Night)</div>
+          <div class="val">${sumC}</div>
+          <div class="sub">${Math.round((sumC/grand)*100)}% of total strength</div>
+        </div>
+      </div>
+
+      <div class="allot-cat-grid">
+        ${shownItems.map(it => {
+          const pA = it.total ? (it.a / it.total) * 100 : 0;
+          const pB = it.total ? (it.b / it.total) * 100 : 0;
+          const pC = it.total ? (it.c / it.total) * 100 : 0;
+          return `
+            <div class="allot-cat-card">
+              <div class="allot-cat-top">
+                <div class="allot-cat-name">${it.icon} ${it.cat}</div>
+                <div class="allot-cat-total">${it.focus}</div>
+              </div>
+              <div class="allot-bar">
+                <div class="ab-a" style="width:${pA}%" title="Shift A: ${it.a}"></div>
+                <div class="ab-b" style="width:${pB}%" title="Shift B: ${it.b}"></div>
+                <div class="ab-c" style="width:${pC}%" title="Shift C: ${it.c}"></div>
+              </div>
+              <div class="allot-mini-chips">
+                <span class="amc amc-a">A: ${it.a}</span>
+                <span class="amc amc-b">B: ${it.b}</span>
+                <span class="amc amc-c">C: ${it.c}</span>
+              </div>
+            </div>
+          `;
+        }).join('')}
+      </div>
     </div>
   `;
 }
